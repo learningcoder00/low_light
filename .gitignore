@@ -6,6 +6,7 @@ tb_logger
 wandb
 tmp
 pretrained_weights
+pretrained_weights_download
 
 basicsr.egg-info/*
 
